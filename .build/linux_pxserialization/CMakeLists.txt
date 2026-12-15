@@ -26,6 +26,7 @@ find_package(PhysX CONFIG REQUIRED)
 
 target_link_libraries(PxSerialization PRIVATE
     PhysX::PhysXExtensions
+    PhysX::PhysXVehicle
     PhysX::PhysXCooking
     PhysX::PhysX
     PhysX::PhysXPvdSDK
